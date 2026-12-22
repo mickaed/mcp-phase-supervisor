@@ -1,0 +1,27 @@
+﻿{
+  "name": "@semanticgyro/mcp-phase-supervisor",
+  "version": "1.0.0",
+  "description": "Deterministic context stabilization and zero-LLM loop interception for AI agents via Semantic Gyroscope invariant monitoring",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "mcp-phase-supervisor": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-memory",
+    "context-stabilization",
+    "deterministic",
+    "loop-prevention",
+    "llm-guard"
+  ],
+  "author": "Semantic Gyroscope Protocol",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1"
+  }
+}
